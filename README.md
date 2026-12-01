@@ -1,7 +1,7 @@
 # Lab 07 – Room Database & Coroutines
 
-- **Sinh viên:** Nguyễn Văn A – MSSV: 12345678
-- **Lớp:** CNTT Kxx – VLSC
+- **Sinh viên:** Lê Thành Nhân – MSSV: 2500115586
+- **Lớp:** CNTT 61VLSC45416301 – VLSC
 - **Môn:** Phát triển Ứng dụng Di động Tích hợp AI
 
 ## Chức năng
