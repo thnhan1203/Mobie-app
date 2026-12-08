@@ -37,8 +37,7 @@ vn.edu.vlsc.lab6_retrofit_api_2500115586/
 ```
 
 ## 📸 Minh chứng Thực thi (Screenshots)
-
-*(Vui lòng xem các ảnh chụp màn hình chạy ứng dụng trong thư mục hoặc báo cáo)*
-
----
+<img width="265" height="531" alt="image" src="https://github.com/user-attachments/assets/3d98ae01-b7d6-4685-b70a-5df6445aff5c" />
+<img width="227" height="522" alt="image" src="https://github.com/user-attachments/assets/bf6ec44e-9422-40a7-8b6e-4eb96e558e31" />
+<img width="235" height="522" alt="image" src="https://github.com/user-attachments/assets/7494c8f8-97fb-4d20-8d6b-c3333518fe96" />
 Biên soạn theo yêu cầu Lab 06 - Môn Phát triển Ứng dụng Di động Tích hợp AI (VLSC).
