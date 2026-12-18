@@ -1,4 +1,4 @@
-package vn.edu.vlsc.lab6_retrofit_api_2500115586
+package vn.edu.vlsc.lab8a_gemini_chat_25001115586
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("vn.edu.vlsc.lab6_retrofit_api_2500115586", appContext.packageName)
+        assertEquals("vn.edu.vlsc.lab8a_gemini_chat_25001115586", appContext.packageName)
     }
 }

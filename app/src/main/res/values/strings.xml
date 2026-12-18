@@ -1,10 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Lab6_Retrofit_API</string>
-    <string name="product_price">$%1$.2f</string>
-    <string name="product_image_desc">Ảnh minh họa sản phẩm %1$s</string>
-    <string name="error_network_prefix">Lỗi mạng: %1$s</string>
-    <string name="btn_retry">Thử lại</string>
-    <string name="product_detail_title">Chi tiết sản phẩm</string>
-    <string name="product_category">Danh mục: %1$s</string>
-    <string name="product_rating">Đánh giá: %1$.1f ★ (%2$d đánh giá)</string>
+    <string name="app_name">VLSC AI Chatbot</string>
+    <string name="hint_prompt">Nhập câu hỏi cho Gemini</string>
+    <string name="btn_send">Gửi</string>
+    <string name="label_user">Bạn</string>
+    <string name="label_ai">Gemini AI</string>
+    <string name="content_desc_loading">AI đang suy nghĩ</string>
+    <string name="error_quota">Bạn gửi quá nhanh hoặc đã hết hạn mức (429). Vui lòng chờ một lát rồi thử lại.</string>
+    <string name="error_network">Không kết nối được mạng hoặc AI phản hồi quá lâu. Kiểm tra Internet và thử lại.</string>
+    <string name="error_generic">Đã xảy ra lỗi khi gọi Gemini. Kiểm tra API Key và xem Logcat.</string>
 </resources>

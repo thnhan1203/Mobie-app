@@ -1,4 +1,4 @@
-package vn.edu.vlsc.lab6_retrofit_api_2500115586
+package vn.edu.vlsc.lab8a_gemini_chat_25001115586
 
 import org.junit.Test
 
