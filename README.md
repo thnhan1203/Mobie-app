@@ -4,7 +4,8 @@
 - Công nghệ: Kotlin, ViewBinding, MVVM, Coroutines, Gemini API (Generative AI SDK)
 
 ## Ảnh chụp màn hình
-![Màn hình chat](screenshots/chat.png)
+![Uploading image.png…]()
+
 
 ## Cách cấu hình
 1. Tạo API Key trên Google AI Studio.
