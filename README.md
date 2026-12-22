@@ -10,8 +10,8 @@
 3. Chạy **Build → Rebuild Project**, sau đó chạy trên thiết bị thật.
 
 ## Ảnh chụp màn hình
-![Màn hình chính](screenshots/main.png)
-![Kết quả Gemini](screenshots/result.png)
+<img width="357" height="496" alt="image" src="https://github.com/user-attachments/assets/cbaed3e6-674b-487e-995e-02d1253e933d" />
+
 
 ## Giới hạn đã biết
 - Cần kết nối Internet.
