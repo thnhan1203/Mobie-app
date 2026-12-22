@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.Lab6_Retrofit_API_2500115586" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lab8bSmartCameraAIAssistant" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.Lab8bSmartCameraAIAssistant" parent="Base.Theme.Lab8bSmartCameraAIAssistant" />
 </resources>

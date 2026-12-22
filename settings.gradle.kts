@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Lab6_Retrofit_API_2500115586"
+rootProject.name = "Lab 8b – Smart Camera AI Assistant"
 include(":app")
  
