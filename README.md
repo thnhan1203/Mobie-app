@@ -51,12 +51,7 @@
 ---
 
 ## 4. Minh chứng hoạt động (Screenshots)
-
-Các ảnh chụp giao diện hoạt động được lưu trong thư mục `screenshots/`:
-* `screenshots/01_ocr_scanner.png`: Màn hình nhận diện văn bản OCR thời gian thực.
-* `screenshots/02_object_detection.png`: Màn hình nhận diện và khoanh vùng vật thể.
-
----
+<img width="482" height="762" alt="image" src="https://github.com/user-attachments/assets/7f7105dc-67cd-4617-9d35-2bd9fc6ad9c7" />
 
 ## 5. Giấy phép & Tác giả
 * Học viên / Sinh viên VLSC
