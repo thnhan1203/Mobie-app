@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VLSC Live Text Scanner</string>
+    <string name="status_starting">Đang khởi động camera...</string>
+    <string name="status_permission_denied">Bạn chưa cấp quyền camera</string>
+    <string name="status_camera_error">Lỗi khởi tạo camera</string>
+    <string name="status_no_text">Chưa phát hiện văn bản</string>
+    <string name="status_detected_lines">Phát hiện %1$d dòng văn bản</string>
+    <string name="status_paused">Đang tạm dừng nhận diện</string>
+    <string name="btn_pause">Tạm dừng</string>
+    <string name="btn_resume">Tiếp tục</string>
+    <string name="btn_copy">Sao chép</string>
+    <string name="btn_switch_mode">Đổi chế độ</string>
+    <string name="btn_virtual_camera_on">Cam Ảo: BẬT</string>
+    <string name="btn_virtual_camera_off">Cam Ảo: TẮT</string>
+    <string name="btn_next_sample">Đổi mẫu</string>
+    <string name="status_virtual_camera">Đang chạy Camera Ảo (Ảnh mẫu %1$d)</string>
+
+    <string name="toast_copied">Đã sao chép nội dung vào bộ nhớ tạm</string>
+    <string name="toast_copy_empty">Không có nội dung để sao chép</string>
+    <string name="mode_ocr">Chế độ: Text Recognition (OCR)</string>
+    <string name="mode_object">Chế độ: Object Detection</string>
+
+    <string name="status_no_objects">Chưa phát hiện vật thể</string>
+    <string name="status_detected_count">Phát hiện %1$d vật thể</string>
+    <string name="label_unknown">Không rõ</string>
+    <string name="label_tracking">#%1$d</string>
+    <string name="label_format">%1$s %2$s %3$d%%</string>
+</resources>
